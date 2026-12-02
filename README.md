@@ -29,6 +29,7 @@ This repository contains my solutions to LeetCode problems solved in Python.
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Jatin07s/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0075-sort-colors](https://github.com/Jatin07s/Leetcode/tree/master/0075-sort-colors) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Jatin07s/Leetcode/tree/master/2161-partition-array-according-to-given-pivot) |
 ## Array
 |  |
@@ -39,6 +40,7 @@ This repository contains my solutions to LeetCode problems solved in Python.
 | [0055-jump-game](https://github.com/Jatin07s/Leetcode/tree/master/0055-jump-game) |
 | [0063-unique-paths-ii](https://github.com/Jatin07s/Leetcode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Jatin07s/Leetcode/tree/master/0064-minimum-path-sum) |
+| [0075-sort-colors](https://github.com/Jatin07s/Leetcode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Jatin07s/Leetcode/tree/master/0078-subsets) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Jatin07s/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0198-house-robber](https://github.com/Jatin07s/Leetcode/tree/master/0198-house-robber) |
@@ -192,6 +194,7 @@ This repository contains my solutions to LeetCode problems solved in Python.
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Jatin07s/Leetcode/tree/master/0075-sort-colors) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/Jatin07s/Leetcode/tree/master/2500-delete-greatest-value-in-each-row) |
 ## Heap (Priority Queue)
 |  |
@@ -202,4 +205,12 @@ This repository contains my solutions to LeetCode problems solved in Python.
 | ------- |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Jatin07s/Leetcode/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/Jatin07s/Leetcode/tree/master/2500-delete-greatest-value-in-each-row) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Jatin07s/Leetcode/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Jatin07s/Leetcode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
