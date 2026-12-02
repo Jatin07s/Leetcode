@@ -48,6 +48,7 @@ This repository contains my solutions to LeetCode problems solved in Python.
 | [0216-combination-sum-iii](https://github.com/Jatin07s/Leetcode/tree/master/0216-combination-sum-iii) |
 | [0322-coin-change](https://github.com/Jatin07s/Leetcode/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Jatin07s/Leetcode/tree/master/0416-partition-equal-subset-sum) |
+| [0912-sort-an-array](https://github.com/Jatin07s/Leetcode/tree/master/0912-sort-an-array) |
 | [0994-rotting-oranges](https://github.com/Jatin07s/Leetcode/tree/master/0994-rotting-oranges) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Jatin07s/Leetcode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Jatin07s/Leetcode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
@@ -195,10 +196,12 @@ This repository contains my solutions to LeetCode problems solved in Python.
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Jatin07s/Leetcode/tree/master/0075-sort-colors) |
+| [0912-sort-an-array](https://github.com/Jatin07s/Leetcode/tree/master/0912-sort-an-array) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/Jatin07s/Leetcode/tree/master/2500-delete-greatest-value-in-each-row) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0912-sort-an-array](https://github.com/Jatin07s/Leetcode/tree/master/0912-sort-an-array) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/Jatin07s/Leetcode/tree/master/2500-delete-greatest-value-in-each-row) |
 ## Simulation
 |  |
@@ -213,4 +216,24 @@ This repository contains my solutions to LeetCode problems solved in Python.
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Jatin07s/Leetcode/tree/master/0075-sort-colors) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Jatin07s/Leetcode/tree/master/0912-sort-an-array) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Jatin07s/Leetcode/tree/master/0912-sort-an-array) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Jatin07s/Leetcode/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Jatin07s/Leetcode/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Jatin07s/Leetcode/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
