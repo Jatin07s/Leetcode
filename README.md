@@ -29,6 +29,7 @@ This repository contains my solutions to LeetCode problems solved in Python.
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Jatin07s/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [2161-partition-array-according-to-given-pivot](https://github.com/Jatin07s/Leetcode/tree/master/2161-partition-array-according-to-given-pivot) |
 ## Array
 |  |
 | ------- |
@@ -48,6 +49,7 @@ This repository contains my solutions to LeetCode problems solved in Python.
 | [0994-rotting-oranges](https://github.com/Jatin07s/Leetcode/tree/master/0994-rotting-oranges) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Jatin07s/Leetcode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Jatin07s/Leetcode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
+| [2161-partition-array-according-to-given-pivot](https://github.com/Jatin07s/Leetcode/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2373-largest-local-values-in-a-matrix](https://github.com/Jatin07s/Leetcode/tree/master/2373-largest-local-values-in-a-matrix) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/Jatin07s/Leetcode/tree/master/2500-delete-greatest-value-in-each-row) |
 ## Backtracking
@@ -198,5 +200,6 @@ This repository contains my solutions to LeetCode problems solved in Python.
 ## Simulation
 |  |
 | ------- |
+| [2161-partition-array-according-to-given-pivot](https://github.com/Jatin07s/Leetcode/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/Jatin07s/Leetcode/tree/master/2500-delete-greatest-value-in-each-row) |
 <!---LeetCode Topics End-->
