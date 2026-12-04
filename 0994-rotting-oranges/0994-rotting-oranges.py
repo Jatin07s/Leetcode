@@ -1,35 +1,42 @@
-class Solution(object):
-    def orangesRotting(self, grid):
-        row = len(grid)
-        col = len(grid[0])
-        ans = 0
+class Solution:
+    def orangesRotting(self, grid: list[list[int]]) -> int:
+        rows = len(grid)
+        cols = len(grid[0])
+        x = []
+        
+        for row in grid:
+            x.append(row.copy())
 
-        while True:
-            rotten = []
+        queue = deque()
+        fresh_oranges = 0    
 
-            for i in range(row):
-                for j in range(col):
-                    if grid[i][j] == 2:
-                        # Check all 4 adjacent cells
-                        for r, c in [(i-1,j), (i+1,j), (i,j-1), (i,j+1)]:
-                            if 0 <= r < row and 0 <= c < col:
-                                if grid[r][c] == 1:
-                                    rotten.append((r, c))
+        for r in range(rows):
+            for c in range(cols):
+                if grid[r][c] == 2:     # rotten 
+                    queue.append((r,c))
+                elif grid[r][c] == 1:
+                    fresh_oranges += 1
 
-            # No fresh orange can rot in this minute
-            if len(rotten) == 0:
-                break
+        minutes = 0
 
-            # Rot all oranges found in this minute
-            for r, c in rotten:
-                grid[r][c] = 2
+        while len(queue) != 0 and fresh_oranges >0:
+            minutes += 1
+            total_rotten = len(queue)
 
-            ans += 1
+            for _ in range(total_rotten):
+                i,j = queue.popleft()
+                for r,c in [(-1,0) , (1,0) , (0,-1) , (0,1)]:
+                    new_r = i+r
+                    new_c = j+c
+                    if new_r < 0 or new_r == rows or new_c < 0 or new_c == cols:
+                        continue
+                    if grid[new_r][new_c] == 0 or grid[new_r][new_c] == 2:
+                        continue
 
-        # Check if any fresh orange remains
-        for i in range(row):
-            for j in range(col):
-                if grid[i][j] == 1:
-                    return -1
+                    fresh_oranges -= 1
+                    grid[new_r][new_c] = 2
+                    queue.append((new_r,new_c))
 
-        return ans
+        if fresh_oranges>0:
+            return -1
+        return minutes                        
